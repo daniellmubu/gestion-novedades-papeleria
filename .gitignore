@@ -1,0 +1,26 @@
+# Dependencias y builds
+backend/target/
+frontend/node_modules/
+frontend/dist/
+backend/data/
+*.jar
+
+# Entornos y secretos
+.env
+.env.local
+*.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
